@@ -73,13 +73,23 @@ bash run.sh --help
 
 Use `bash run.sh` from the cloned repository; the launcher resolves its own working directory. It does not modify system settings or invoke sudo.
 
+### Interactive JSON export
+
+Run the Evidence Ledger edition directly in your Linux terminal:
+
+```bash
+python3 scorpion_report.py
+```
+
+The terminal displays **Made by: ABHISHEK JYANT (Evidence Ledger edition)** and asks for a local HTML filename and a JSON output filename. Press Enter at the output prompt to use `scorpion-report.json`. The program reports the saved file's absolute path when export completes. It prevents accidentally overwriting the input HTML file.
+
 ## Command reference
 
 | Argument | Purpose |
 |---|---|
 | `html_file` | Path to a UTF-8 HTML document saved locally. |
 | `--json-output`, `-o` | Destination JSON file; defaults to `scorpion-report.json`. |
-| `--help` | Display the command reference. |
+| `--help` | Display the command reference and the edition credit. |
 
 ```bash
 bash run.sh sample.html --json-output scorpion-report.json
