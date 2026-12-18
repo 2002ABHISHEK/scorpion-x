@@ -52,7 +52,7 @@ tool_banner = """
       => A fast CLI tool for safe endpoint enumeration and reconnaissance
       => It collects URLs, parameters, Emails & Numbers
 
-       Made by : SANTOSHI
+       Made by : ABHISHEK JYANT
 """
 
 # Print the ASCII art banner
