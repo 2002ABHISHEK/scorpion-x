@@ -1,50 +1,35 @@
-![Scorpion-X](banner.svg)
+<p align="center"><img src="banner.svg" alt="SCORPION-X | Evidence Ledger" width="100%"></p>
 
-# SCORPION-X · The Web Recon Predator
+# SCORPION-X | Evidence Ledger
 
-[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://python.org) ![Module](https://img.shields.io/badge/OSINT-Web%20Recon-b6ff39) ![Kali](https://img.shields.io/badge/Platform-Kali%20Linux-151515) ![Status](https://img.shields.io/badge/Status-Source%20Included-brightgreen)
+> Offline HTML inventory and JSON evidence export
 
-> A lightweight, same-origin web reconnaissance utility that enumerates visited URLs and extracts publicly visible email addresses and phone numbers from an authorized website.
+![Python](https://img.shields.io/badge/Python-3.9%2B-2ea44f?logo=python)
+![Linux](https://img.shields.io/badge/Linux-Kali%20%7C%20Parrot%20%7C%20Ubuntu-111111?logo=linux)
+![License](https://img.shields.io/badge/License-MIT-brightgreen)
 
-## Hacker-themed front interface
-Open [`index.html`](index.html) in your browser. It is a **static demonstration interface**, not a live scanner or API server.
+## Linux quick start
 
-## Features
-- Same-origin BFS crawl of HTML links and linked resources.
-- Configurable page limit and timeout.
-- Email recognition using regular expressions and `mailto:` extraction.
-- Indian mobile-number detection plus `tel:` link extraction.
-- URL normalization, fragment stripping and visited-page tracking.
-- Terminal results listing visited count and distinct contacts.
-
-## Install (Kali / Debian / Ubuntu)
 ```bash
-sudo apt update
-sudo apt install -y python3 python3-venv
 git clone https://github.com/2002ABHISHEK/scorpion-x.git
 cd scorpion-x
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+bash run.sh /path/to/saved-page.html --json-output scorpion-report.json
 ```
-If using the downloaded ZIP, extract it and run these commands from the `scorpion-x` directory without cloning.
+The new `scorpion_report.py` processes a locally saved HTML document, deduplicates referenced links and explicit mailto/tel links, and writes structured JSON. It never fetches a website. The original uploaded `scorpion.py` remains available separately in the repository history; this entrypoint does not run it. The original source credits SANTOSHI; attribution and redistribution rights must be respected.
 
-## Run
-```bash
-python3 scorpion.py --help
-python3 scorpion.py https://your-authorized-domain.example --limit 50 --timeout 8
-python3 scorpion.py https://your-authorized-domain.example -l 15 -t 10
-```
-If the URL is omitted, the CLI prompts for one. `--limit` defaults to **50** pages and `--timeout` to **8** seconds.
+## Linux terminal interface
 
-## Output
-Reports the count of visited URLs, unique email addresses and phone numbers, followed by the observed values. Current source **does not export JSON**; that is a future enhancement.
+The following are original Linux terminal screenshots supplied by the project author.
 
-## Current scope and limitations
-This uploaded implementation is a crawler/contact extractor. It **does not currently implement a 50–500 endpoint guarantee**, subdomain discovery, service scanning, or a graphical live scanner. A page limit controls maximum visits, not a guarantee of endpoint discovery. It follows same-origin URLs but request redirects should be reviewed before scanning untrusted web applications. Phone patterns are partly tuned to India and may miss other formats.
+**Original Scorpion terminal banner**
 
-## Attribution
-The supplied source has an existing `Made by : SANTOSHI` banner. This attribution has been retained in the uploaded code; confirm provenance and appropriate sharing rights before publishing it as your own work.
+![Original Scorpion terminal banner](scorpion-terminal.webp)
 
-## Research safety
-Run only on assets you own or are authorized to assess. Avoid gathering private contact information unnecessarily and respect site terms, privacy, and rate limits.
+
+## Frontend preview
+
+Open `index.html` from the cloned directory. The HTML/CSS terminal preview is a static demonstration, not a live browser scanner.
+
+## License and responsible use
+
+MIT — see [LICENSE](LICENSE) for license text. Third-party code is subject to its original terms. Use security tools only in authorized lab environments or within a documented testing scope.
