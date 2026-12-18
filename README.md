@@ -118,8 +118,14 @@ This format is suitable for attaching to a local review report, not for assertin
 
 <img src="scorpion-maintainer.svg" alt="Scorpion-X Evidence Ledger — maintainer attribution" width="100%">
 
-<details open>
-<summary><strong>Original Scorpion terminal screenshot</strong></summary>
+### Maintainer-supplied terminal preview
+
+<img src="scorpion-terminal-current.webp" alt="Scorpion terminal screenshot supplied by Abhishek Jyant" width="100%">
+
+*Screenshot supplied by Abhishek Jyant, showing the historical Scorpion terminal interface with his updated display credit. The Evidence Ledger exporter documented above uses the local-file workflow.*
+
+<details>
+<summary><strong>Original Scorpion terminal screenshot (archive)</strong></summary>
 
 ![Original Scorpion Linux interface](scorpion-terminal.webp)
 
@@ -136,7 +142,8 @@ The historical screenshot is retained without altering its original creator cred
 | `run.sh` | Linux launcher for the offline exporter. |
 | `sample.html` | Synthetic demonstration input. |
 | `banner.svg` / `scorpion-maintainer.svg` | Project and maintainer banners. |
-| `scorpion-terminal.webp` | Original terminal screenshot. |
+| `scorpion-terminal-current.webp` | Maintainer-supplied terminal preview. |
+| `scorpion-terminal.webp` | Original terminal screenshot, preserved for provenance. |
 | `index.html` | Static local documentation preview. |
 
 ## Interpretation and limitations
